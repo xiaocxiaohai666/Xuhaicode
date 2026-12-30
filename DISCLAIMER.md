@@ -1,6 +1,6 @@
 # 免责声明
 
-本仓库（**Xuhaicode**）由作者 [@xiaocxiaohai666](https://github.com/xiaocxiaohai666) 个人创建和维护，仅供学习、研究与个人非商业使用。使用、复制或分发本仓库的任何内容，即表示你已阅读并同意以下全部条款。
+本仓库（**Xuhaicode**）由作者 [@xiaocxiaohai666](https://github.com/xiaocxiaohai666) 创建和维护，以 MIT 许可证开源，**允许商用**（包括修改、分发与商业使用，以根目录 LICENSE 为准）。使用、复制或分发本仓库的任何内容，即表示你已阅读并同意以下全部条款。
 
 ## 项目特定说明
 
@@ -14,16 +14,9 @@
 
 你应自行评估并承担使用本仓库内容（包括但不限于代码运行、配置修改、数据导入、图片或文本生成、部署与分发）所产生的全部风险。在适用法律允许的最大范围内，作者不对因使用或无法使用本仓库内容而产生的任何直接、间接、附带、特殊、惩罚性或后果性损害承担责任，包括但不限于数据丢失、设备损坏、业务中断、利润损失、法律纠纷或第三方索赔。
 
-## 3. 禁止未经授权的商业使用
+## 3. 许可与商用
 
-除本仓库根目录所附 LICENSE 文件明确允许的情形外，未经作者事先书面许可，不得将本仓库的全部或部分内容用于商业目的，包括但不限于：
-
-- 出售、出租、许可或再许可本仓库内容，或基于本仓库内容制作衍生作品并收费；
-- 将本仓库内容集成进商业产品或商业服务，或作为付费产品、付费课程的组成部分分发；
-- 以本仓库内容为基础提供收费的部署、定制、咨询、代运维等服务；
-- 未经授权移除、隐藏或篡改本仓库中的版权声明、作者署名或许可标识。
-
-以上限制同样适用于基于本仓库制作的衍生作品，除非相应许可证另有明确约定。
+本仓库按根目录 LICENSE 文件授权，允许自由使用、复制、修改、分发及商业使用（含收费产品与商业服务）。使用时应遵守所用许可证的条件：MIT 要求保留版权声明与许可文本；CC0 1.0 不要求署名。不得未经许可移除、隐藏或篡改本仓库中的版权声明、作者署名或许可标识；超出 LICENSE 授权范围的使用，须另行取得权利人书面许可。
 
 ## 4. 合法合规使用
 
@@ -39,16 +32,16 @@
 
 ## 7. 与许可证的关系
 
-本声明不修改、不替代、也不撤销本仓库根目录 LICENSE 文件（如有）已经授予的权利。若本声明与 LICENSE 存在不一致，就 LICENSE 已明确许可的范围以 LICENSE 为准；其余未获许可的部分，作者保留一切权利。未附 LICENSE 文件时，本仓库内容默认受版权法保护，作者保留所有未明确授予的权利。
+本声明不修改、不替代、也不撤销本仓库根目录 LICENSE 已经授予的权利。若本声明与 LICENSE 存在不一致，就 LICENSE 已明确许可的范围以 LICENSE 为准。
 
 ## 8. 声明更新与联系方式
 
-作者可能随时更新本声明，更新后的版本自发布之日起生效。如需商业授权或其他合作，请通过本仓库 Issues 联系作者。
+作者可能随时更新本声明，更新不影响 LICENSE 已授予的权利。如需其他授权或合作，请通过本仓库 Issues 联系作者。
 
 ---
 
 ## English Summary
 
-This repository is provided “AS IS”, without warranty of any kind. Use it at your own risk. Unless explicitly permitted by the LICENSE file in the repository root or by the author's prior written consent, you may not use the contents of this repository for any commercial purpose. The author is not liable for any damages, data loss, or legal disputes arising from the use of this repository. Third-party content remains subject to its own licenses. This disclaimer does not revoke rights granted by the existing LICENSE.
+This repository is open-source under the LICENSE file in its root and may be used, modified, distributed, and used for commercial purposes as permitted by that LICENSE. It is provided "AS IS", without warranty of any kind, and you use it at your own risk. The author is not liable for any damages, data loss, or legal disputes arising from the use of this repository. Third-party content remains subject to its own licenses. This disclaimer does not revoke any rights granted by the LICENSE.
 
-*最后更新：2026-12-22*
+*最后更新：2026-12-30*
