@@ -1,6 +1,6 @@
 # 免责声明
 
-本仓库（**Xuhaicode**）由作者 [@xiaocxiaohai666](https://github.com/xiaocxiaohai666) 创建和维护，以 MIT 许可证开源，**允许商用**（包括修改、分发与商业使用，以根目录 LICENSE 为准）。使用、复制或分发本仓库的任何内容，即表示你已阅读并同意以下全部条款。
+本仓库（**Xuhaicode**）由作者 [@xiaocxiaohai666](https://github.com/xiaocxiaohai666) 创建和维护，以 [MIT + No Capture License（MITNC-1.1）](https://github.com/the-shop/mitnc) 授权，**对非排除方允许自由使用、修改、分发与商用**（排除条款见根目录 LICENSE 第 2 节）。使用、复制或分发本仓库的任何内容，即表示你已阅读并同意以下全部条款。
 
 ## 项目特定说明
 
@@ -14,9 +14,9 @@
 
 你应自行评估并承担使用本仓库内容（包括但不限于代码运行、配置修改、数据导入、图片或文本生成、部署与分发）所产生的全部风险。在适用法律允许的最大范围内，作者不对因使用或无法使用本仓库内容而产生的任何直接、间接、附带、特殊、惩罚性或后果性损害承担责任，包括但不限于数据丢失、设备损坏、业务中断、利润损失、法律纠纷或第三方索赔。
 
-## 3. 许可与商用
+## 3. 许可、商用与排除条款
 
-本仓库按根目录 LICENSE 文件授权，允许自由使用、复制、修改、分发及商业使用（含收费产品与商业服务）。使用时应遵守所用许可证的条件：MIT 要求保留版权声明与许可文本；CC0 1.0 不要求署名。不得未经许可移除、隐藏或篡改本仓库中的版权声明、作者署名或许可标识；超出 LICENSE 授权范围的使用，须另行取得权利人书面许可。
+本仓库按根目录 LICENSE（MITNC-1.1）授权：除 LICENSE 第 2 节定义的排除方（Excluded Party）外，任何人可免费使用、复制、修改、合并、发布、分发、再许可和销售本仓库内容，包括商业用途；分发或再许可时须保留版权声明与完整许可文本（含第 1、2 节及 SPDX 标识）。排除方以及代表其运行的爬虫、流水线、模型或服务不获得任何授权，详见 LICENSE 第 2 节；合规下游接收方不受影响。
 
 ## 4. 合法合规使用
 
@@ -32,7 +32,7 @@
 
 ## 7. 与许可证的关系
 
-本声明不修改、不替代、也不撤销本仓库根目录 LICENSE 已经授予的权利。若本声明与 LICENSE 存在不一致，就 LICENSE 已明确许可的范围以 LICENSE 为准。
+本声明不修改、不替代、也不撤销根目录 LICENSE 已经授予的权利，也不扩大其排除范围；若本声明与 LICENSE 存在不一致，以 LICENSE 为准。本许可证属于 Source-Available（源码可用）许可，非 OSI 定义的开源许可。
 
 ## 8. 声明更新与联系方式
 
@@ -42,6 +42,6 @@
 
 ## English Summary
 
-This repository is open-source under the LICENSE file in its root and may be used, modified, distributed, and used for commercial purposes as permitted by that LICENSE. It is provided "AS IS", without warranty of any kind, and you use it at your own risk. The author is not liable for any damages, data loss, or legal disputes arising from the use of this repository. Third-party content remains subject to its own licenses. This disclaimer does not revoke any rights granted by the LICENSE.
+This repository is licensed under MITNC-1.1 (MIT + No Capture), a source-available (not OSI open-source) license. Non-Excluded Parties may freely use, copy, modify, merge, publish, distribute, sublicense, and sell the Work, including for commercial purposes, subject to the LICENSE in the repository root, which reserves all rights against Excluded Parties. The Work is provided "AS IS", without warranty of any kind, and you use it at your own risk. The author is not liable for any damages, data loss, or legal disputes arising from its use. Third-party content remains subject to its own licenses. This disclaimer does not revoke or expand rights granted by the LICENSE.
 
 *最后更新：2026-12-30*
